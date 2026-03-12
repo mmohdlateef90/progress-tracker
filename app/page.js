@@ -15,7 +15,6 @@ const STATUSES = [
   { id: "on-hold", label: "On Hold", color: "#6B7280" },
 ];
 
-const FONTS = `@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap');`;
 
 const STATUS_COLORS = Object.fromEntries(STATUSES.map(s => [s.id, s.color]));
 
@@ -116,7 +115,6 @@ export default function App() {
   return (
     <>
       <style>{`
-        ${FONTS}
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { background: #080808; }
         :root {
@@ -516,7 +514,7 @@ export default function App() {
         {/* Header */}
         <div className="header">
           <div className="header-left">
-            <h1>LATEEF'S GROWTH LOG</h1>
+            <h1>LATEEF&apos;S GROWTH LOG</h1>
             <p>Learnings · Outcomes · Progress</p>
           </div>
           <button className="add-btn" onClick={() => { setShowForm(true); setEditId(null); setForm(EMPTY_FORM); }}>

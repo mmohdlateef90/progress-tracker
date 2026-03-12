@@ -47,6 +47,10 @@ git push -u origin main
 
 ## Post-Deployment
 
+> **Tip:** this app uses a client-side mount guard (`mounted` state) on the homepage because it reads/writes `localStorage`. The placeholder div ensures there are no hydration errors when rendering on Vercel.
+
+
+
 - Your app can be accessed at the Vercel-provided URL
 - All data is stored locally in your browser - no backend needed
 - Share the URL to access your tracker from anywhere

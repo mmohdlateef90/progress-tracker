@@ -18,7 +18,10 @@ A modern, dark-themed progress tracker application built with Next.js and React.
 - **UI Library**: React 18
 - **Storage**: Browser localStorage
 - **Styling**: CSS-in-JS (inline styles)
-- **Fonts**: DM Mono, Syne from Google Fonts
+- **Fonts**: DM Mono, Syne from Google Fonts (loaded with `next/font` in layout)
+
+> **Note:** the main page uses a client-side mount guard (`mounted` state) to avoid hydration mismatches since it reads from `localStorage`. This keeps SSR and client markup identical until the component mounts.
+
 
 ## Getting Started
 

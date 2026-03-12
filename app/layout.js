@@ -1,6 +1,8 @@
-import { Inter } from "next/font/google";
+import { Inter, DM_Mono, Syne } from "next/font/google";
 
 const inter = Inter({ subsets: ["latin"] });
+const dmMono = DM_Mono({ subsets: ["latin"], weight: ["300","400","500"] });
+const syne = Syne({ subsets: ["latin"], weight: ["400","500","600","700","800"] });
 
 export const metadata = {
   title: "Lateef's Growth Log",
@@ -13,10 +15,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <head>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-      </head>
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.className} ${dmMono.className} ${syne.className}`}>{children}</body>
     </html>
   );
 }
